@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromal Vasanth | Full-Stack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#121212',
+                        card: '#1E1E1E',
+                        primary: '#ffffff',
+                        secondary: '#a3a3a3'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .glass {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-dark text-primary antialiased selection:bg-white selection:text-dark">
+
+    <nav class="fixed w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-wider">AROMAL<span class="text-secondary font-light">VASANTH</span></h1>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-secondary transition">About</a>
+                <a href="#skills" class="hover:text-secondary transition">Skills</a>
+                <a href="#projects" class="hover:text-secondary transition">Projects</a>
+                <a href="#experience" class="hover:text-secondary transition">Experience</a>
+                <a href="#contact" class="hover:text-secondary transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center pt-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="inline-block px-3 py-1 mb-4 border border-white/20 rounded-full text-xs text-secondary tracking-widest uppercase">
+                MCA Student & MERN Developer
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Bridging Business Logic <br />
+                <span class="text-secondary">with Technical Design.</span>
+            </h1>
+            <p class="text-lg text-secondary max-w-2xl mx-auto mb-10">
+                I am a Master of Computer Applications student at FISAT with a background in Business Administration. I build scalable full-stack applications and explore Data Science & AI.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#contact" class="bg-white text-dark px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition">
+                    Contact Me
+                </a>
+                <a href="https://github.com/aromal854" target="_blank" class="border border-white/20 px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">
+                    <i class="fab fa-github mr-2"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-card/30">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 border-l-4 border-white pl-4">Technical Arsenal</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass p-6 rounded-xl hover:-translate-y-1 transition duration-300">
+                    <div class="text-2xl mb-4"><i class="fas fa-layer-group"></i></div>
+                    <h3 class="font-bold mb-3">Full-Stack</h3>
+                    <ul class="text-secondary space-y-2 text-sm">
+                        <li>React.js</li>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>Tailwind / Bootstrap</li>
+                    </ul>
+                </div>
+
+                <div class="glass p-6 rounded-xl hover:-translate-y-1 transition duration-300">
+                    <div class="text-2xl mb-4"><i class="fas fa-code"></i></div>
+                    <h3 class="font-bold mb-3">Languages</h3>
+                    <ul class="text-secondary space-y-2 text-sm">
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>C</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="glass p-6 rounded-xl hover:-translate-y-1 transition duration-300">
+                    <div class="text-2xl mb-4"><i class="fas fa-database"></i></div>
+                    <h3 class="font-bold mb-3">Data & Cloud</h3>
+                    <ul class="text-secondary space-y-2 text-sm">
+                        <li>MongoDB</li>
+                        <li>MySQL</li>
+                        <li>AWS (Cloud Foundations)</li>
+                        <li>Pandas / Numpy</li>
+                    </ul>
+                </div>
+
+                <div class="glass p-6 rounded-xl hover:-translate-y-1 transition duration-300">
+                    <div class="text-2xl mb-4"><i class="fas fa-tools"></i></div>
+                    <h3 class="font-bold mb-3">Tools</h3>
+                    <ul class="text-secondary space-y-2 text-sm">
+                        <li>Git & GitHub</li>
+                        <li>Postman</li>
+                        <li>VS Code</li>
+                        <li>Scikit-learn</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 border-l-4 border-white pl-4">Featured Projects</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="group relative bg-card border border-white/5 rounded-2xl overflow-hidden hover:border-white/20 transition">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold">Smart-HR</h3>
+                            <span class="text-xs border border-white/20 px-2 py-1 rounded text-secondary">AI-Powered</span>
+                        </div>
+                        <p class="text-secondary mb-6 text-sm leading-relaxed">
+                            A MERN stack application featuring a rule-based AI engine for intelligent decision support. It analyzes team conflicts for leave suggestions and scores performance for promotion recommendations.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">React.js</span>
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">Node.js</span>
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">MongoDB</span>
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">JWT</span>
+                        </div>
+                        <a href="https://github.com/aromal854" target="_blank" class="text-white font-bold text-sm hover:underline">View Source <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="group relative bg-card border border-white/5 rounded-2xl overflow-hidden hover:border-white/20 transition">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold">Internal Mark Calculator</h3>
+                            <span class="text-xs border border-white/20 px-2 py-1 rounded text-secondary">Automation</span>
+                        </div>
+                        <p class="text-secondary mb-6 text-sm leading-relaxed">
+                            Web application that automates the calculation of total internal marks based on attendance, exams, and assignments. Features automated email notifications for results.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">MERN Stack</span>
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">Automation</span>
+                            <span class="bg-white/5 text-xs px-3 py-1 rounded-full text-gray-300">Email API</span>
+                        </div>
+                        <a href="https://github.com/aromal854" target="_blank" class="text-white font-bold text-sm hover:underline">View Source <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-card/30">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 border-l-4 border-white pl-4">Journey</h2>
+            
+            <div class="space-y-12 border-l border-white/10 ml-2 pl-8">
+                <div class="relative">
+                    <span class="absolute -left-10 top-1 w-4 h-4 rounded-full bg-white border-4 border-dark"></span>
+                    <span class="text-xs text-secondary mb-1 block">2024 - Present</span>
+                    <h3 class="text-xl font-bold">Master of Computer Applications (MCA)</h3>
+                    <p class="text-sm text-secondary">FISAT, Angamaly • CGPA: 7.64</p>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute -left-10 top-1 w-4 h-4 rounded-full bg-card border-2 border-white"></span>
+                    <span class="text-xs text-secondary mb-1 block">Mar 2024 - Jun 2024</span>
+                    <h3 class="text-xl font-bold">HR Recruiter</h3>
+                    <p class="text-sm text-secondary">MP Dominic, Aluva</p>
+                    <p class="text-sm text-gray-500 mt-2">Managed candidate communication, utilized LinkedIn for sourcing, and maintained candidate databases.</p>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute -left-10 top-1 w-4 h-4 rounded-full bg-card border-2 border-white"></span>
+                    <span class="text-xs text-secondary mb-1 block">2020 - 2023</span>
+                    <h3 class="text-xl font-bold">Bachelor of Business Administration (BBA)</h3>
+                    <p class="text-sm text-secondary">S.A.S SNDP Yogam College, Konni • CGPA: 6.74</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Let's Connect</h2>
+            <p class="text-secondary mb-10 max-w-xl mx-auto">
+                I am currently looking for internship opportunities in Full Stack Development. Feel free to reach out if you'd like to discuss my projects or potential collaborations.
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-6 mb-12">
+                <a href="mailto:aromal.vasanth.dev@gmail.com" class="glass px-8 py-4 rounded-lg hover:bg-white hover:text-dark transition flex items-center justify-center gap-3">
+                    <i class="fas fa-envelope"></i> aromal.vasanth.dev@gmail.com
+                </a>
+                <a href="tel:+918547019411" class="glass px-8 py-4 rounded-lg hover:bg-white hover:text-dark transition flex items-center justify-center gap-3">
+                    <i class="fas fa-phone"></i> +91 8547019411
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-8 text-2xl">
+                <a href="https://linkedin.com/in/aromal-vasanth" target="_blank" class="text-secondary hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/aromal854" target="_blank" class="text-secondary hover:text-white transition"><i class="fab fa-github"></i></a>
+                <a href="#" class="text-secondary hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <footer class="mt-20 text-xs text-secondary">
+                <p>&copy; 2025 Aromal Vasanth. All rights reserved.</p>
+            </footer>
+        </div>
+    </section>
+
+</body>
+</html>
